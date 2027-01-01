@@ -1,0 +1,619 @@
+<!DOCTYPE html><html lang="uz" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharifov TG — To‘liq Admin panel (28 modul)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#171B27',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D7D9E9',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EBEDFE',
+        'light-surface-container-high': '#E5E7F8',
+        'light-surface-container-highest': '#DFE2F2',
+        'light-on-surface': '#171B27',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2C303C',
+        'light-inverse-on-surface': '#EEF0FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F131E',
+        'dark-on-background': '#DFE2F2',
+        'dark-surface': '#0F131E',
+        'dark-surface-dim': '#0A0E19',
+        'dark-surface-bright': '#353945',
+        'dark-surface-container-lowest': '#0A0E19',
+        'dark-surface-container-low': '#171B27',
+        'dark-surface-container': '#1B1F2B',
+        'dark-surface-container-high': '#262A36',
+        'dark-surface-container-highest': '#313441',
+        'dark-on-surface': '#DFE2F2',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#DFE2F2',
+        'dark-inverse-on-surface': '#2C303C',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jost"', 'sans-serif'],
+        'headline': ['"Jost"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Left Sidebar (28 Modules Grouped) -->
+    <aside class="w-72 shrink-0 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-r border-light-outline-variant dark:border-dark-outline-variant flex flex-col">
+      <!-- Brand -->
+      <div class="h-16 px-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between shrink-0">
+        <a href="../bosh-sahifa/BoshSahifa.html" class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 4L3 11.5L9.5 14L17.5 7.5L11.5 15.5L17 20L21 4Z" fill="currentColor"></path>
+            </svg>
+          </span>
+          <div>
+            <p data-design-text-token="title-md" class="font-display text-title-md text-light-on-surface dark:text-dark-on-surface leading-tight">Sharifov TG</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary">Admin · 28 modul</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Scrollable 28-Module Navigation -->
+      <nav id="admin-sidebar-nav" aria-label="Admin modullari" class="flex-1 overflow-y-auto p-gutter-sm flex flex-col gap-gutter-md">
+        <!-- Populated cleanly via script + fallback -->
+      </nav>
+
+      <div class="p-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant shrink-0">
+        <a href="../bosh-sahifa/BoshSahifa.html" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+          <span>Saytga qaytish</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Bar -->
+      <header class="sticky top-0 z-30 h-16 px-gutter-xl bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md flex-1 min-w-0">
+          <span id="current-module-badge" data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm whitespace-nowrap">1 / 28</span>
+          <h1 id="current-module-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface truncate">Dashboard (Bosh sahifa)</h1>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <input type="text" placeholder="Tezkor qidiruv..." class="hidden md:block w-56 px-gutter-md py-2 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-body-sm text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary focus:outline-none">
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mavzuni almashtirish" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]">light_mode</span>
+          </button>
+          <div class="flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="w-6 h-6 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container inline-flex items-center justify-center font-label text-label-sm">S</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface whitespace-nowrap">Super Admin</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dynamic Module Workspace -->
+      <main id="admin-workspace" class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+        <!-- Rendered dynamically; default Dashboard is below -->
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      var icon = document.getElementById('theme-icon');
+      if (toggle && icon) {
+        toggle.addEventListener('click', function () {
+          var isDark = html.classList.toggle('dark');
+          icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        });
+      }
+
+      var groups = [
+        {
+          label: 'Asosiy',
+          items: [
+            { id: 'dashboard', num: 1, title: 'Dashboard', icon: 'dashboard' },
+            { id: 'orders', num: 2, title: 'Buyurtmalar', icon: 'receipt_long' },
+            { id: 'products', num: 3, title: 'Mahsulotlar', icon: 'inventory_2' },
+            { id: 'categories', num: 4, title: 'Kategoriyalar', icon: 'category' },
+            { id: 'customers', num: 5, title: 'Mijozlar', icon: 'group' }
+          ]
+        },
+        {
+          label: 'Moliya va To‘lovlar',
+          items: [
+            { id: 'payments', num: 6, title: 'To‘lovlar', icon: 'payments' },
+            { id: 'wallets', num: 7, title: 'Hamyonlar', icon: 'account_balance_wallet' },
+            { id: 'transactions', num: 8, title: 'Tranzaksiyalar', icon: 'swap_horiz' },
+            { id: 'profit', num: 9, title: 'Foyda va xarajatlar', icon: 'trending_up' },
+            { id: 'refunds', num: 10, title: 'Refundlar', icon: 'assignment_return' }
+          ]
+        },
+        {
+          label: 'Marketing va Kontent',
+          items: [
+            { id: 'promos', num: 11, title: 'Promo-kodlar', icon: 'confirmation_number' },
+            { id: 'bonuses', num: 12, title: 'Bonuslar', icon: 'loyalty' },
+            { id: 'referrals', num: 13, title: 'Referral tizimi', icon: 'share' },
+            { id: 'reviews', num: 14, title: 'Sharhlar', icon: 'reviews' },
+            { id: 'blog', num: 15, title: 'Blog', icon: 'article' }
+          ]
+        },
+        {
+          label: 'Operatsiyalar',
+          items: [
+            { id: 'delivery', num: 16, title: 'Yetkazib berish', icon: 'local_shipping' },
+            { id: 'support', num: 17, title: 'Support markazi', icon: 'support_agent' },
+            { id: 'tgbot', num: 18, title: 'Telegram Bot', icon: 'smart_toy' }
+          ]
+        },
+        {
+          label: 'Xodimlar va Hisobotlar',
+          items: [
+            { id: 'admins', num: 19, title: 'Administratorlar', icon: 'admin_panel_settings' },
+            { id: 'roles', num: 20, title: 'Rollar va ruxsatlar', icon: 'verified_user' },
+            { id: 'reports', num: 21, title: 'Hisobotlar', icon: 'summarize' }
+          ]
+        },
+        {
+          label: 'Sozlamalar va Tizim',
+          items: [
+            { id: 'settings', num: 22, title: 'Umumiy sozlamalar', icon: 'settings' },
+            { id: 'paysettings', num: 23, title: 'To‘lov sozlamalari', icon: 'credit_card' },
+            { id: 'security', num: 24, title: 'Xavfsizlik', icon: 'shield' },
+            { id: 'audit', num: 25, title: 'Audit Log', icon: 'history' },
+            { id: 'notifications', num: 26, title: 'Bildirishnomalar', icon: 'notifications' },
+            { id: 'cms', num: 27, title: 'Sayt kontenti', icon: 'web' },
+            { id: 'backup', num: 28, title: 'Backup va tizim holati', icon: 'dns' }
+          ]
+        }
+      ];
+
+      var activeId = 'dashboard';
+      var navEl = document.getElementById('admin-sidebar-nav');
+      var wsEl = document.getElementById('admin-workspace');
+      var badgeEl = document.getElementById('current-module-badge');
+      var titleEl = document.getElementById('current-module-title');
+
+      function kpiCard(label, val, sub, subClass) {
+        return '<div class="p-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">' +
+          '<span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">' + label + '</span>' +
+          '<span class="font-mono text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">' + val + '</span>' +
+          '<span class="font-body text-body-sm ' + (subClass || 'text-light-on-surface-variant dark:text-dark-on-surface-variant') + '">' + sub + '</span>' +
+        '</div>';
+      }
+
+      function renderTable(title, cols, rows, actionLabel) {
+        var headerBtn = actionLabel
+          ? '<button type="button" class="px-gutter-md py-2 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">' + actionLabel + '</button>'
+          : '';
+        return '<div class="rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">' +
+          '<div class="p-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">' +
+            '<h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">' + title + '</h2>' + headerBtn +
+          '</div>' +
+          '<div class="overflow-x-auto"><table class="w-full text-left border-collapse">' +
+            '<thead><tr class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container">' +
+              cols.map(function (c) { return '<th class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant whitespace-nowrap">' + c + '</th>'; }).join('') +
+            '</tr></thead>' +
+            '<tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant">' +
+              rows.map(function (r) {
+                return '<tr>' + r.map(function (cell) { return '<td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface whitespace-nowrap">' + cell + '</td>'; }).join('') + '</tr>';
+              }).join('') +
+            '</tbody></table></div></div>';
+      }
+
+      function renderDashboard() {
+        return '' +
+          '<div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">' +
+            kpiCard('Umumiy savdo summasi', '482 500 000 so‘m', 'Barcha davrlar bo‘yicha', 'text-light-primary dark:text-dark-primary') +
+            kpiCard('Bugungi tushum', '4 820 000 so‘m', '+18% kechagiga nisbatan', 'text-success') +
+            kpiCard('Oylik tushum', '96 400 000 so‘m', 'Yanvar 2027', 'text-light-secondary dark:text-dark-secondary') +
+            kpiCard('Sof foyda', '18 920 000 so‘m', 'Foyda marjasi: 19.6%', 'text-success') +
+            kpiCard('Jami buyurtmalar', '4 218 ta', '98.4% muvaffaqiyatli') +
+            kpiCard('Kutilayotgan buyurtmalar', '6 ta', 'O‘rtacha vaqt: 9.4s', 'text-warning') +
+            kpiCard('Jami mijozlar', '1 284 nafar', 'Faol foydalanuvchilar') +
+            kpiCard('Yangi ro‘yxatdan o‘tganlar', '+46 nafar', 'Bugungi qo‘shilganlar', 'text-success') +
+          '</div>' +
+
+          '<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">' +
+            '<div class="lg:col-span-8 p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">' +
+              '<div class="flex items-center justify-between">' +
+                '<h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Savdo va foyda grafigi (7 kun)</h2>' +
+                '<span class="font-label text-label-sm text-light-primary dark:text-dark-primary">so‘m · kunlik</span>' +
+              '</div>' +
+              '<div class="grid grid-cols-7 gap-gutter-sm items-end h-40 pt-gutter-md">' +
+                [
+                  { d: 'Du', h: 'h-20', v: '3.1M' }, { d: 'Se', h: 'h-24', v: '3.8M' }, { d: 'Ch', h: 'h-28', v: '4.2M' },
+                  { d: 'Pa', h: 'h-24', v: '3.9M' }, { d: 'Ju', h: 'h-32', v: '4.9M' }, { d: 'Sh', h: 'h-36', v: '5.4M' }, { d: 'Ya', h: 'h-28', v: '4.8M' }
+                ].map(function (b) {
+                  return '<div class="flex flex-col items-center gap-gutter-xs">' +
+                    '<span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">' + b.v + '</span>' +
+                    '<div class="w-full ' + b.h + ' rounded-t-md bg-light-primary-container dark:bg-dark-primary-container"></div>' +
+                    '<span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">' + b.d + '</span>' +
+                  '</div>';
+                }).join('') +
+              '</div>' +
+            '</div>' +
+
+            '<div class="lg:col-span-4 p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">' +
+              '<h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">To‘lov usullari</h2>' +
+              '<div class="flex flex-col gap-gutter-sm">' +
+                [
+                  ['Payme', '38%'], ['Click', '31%'], ['Uzcard / Humo', '18%'], ['Uzum Checkout', '8%'], ['Paynet', '5%']
+                ].map(function (p) {
+                  return '<div class="flex items-center justify-between py-1.5 border-b border-light-outline-variant dark:border-dark-outline-variant">' +
+                    '<span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">' + p[0] + '</span>' +
+                    '<span class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums">' + p[1] + '</span>' +
+                  '</div>';
+                }).join('') +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+
+          '<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">' +
+            renderTable('Eng ko‘p sotilgan mahsulotlar', ['Mahsulot', 'Sotildi', 'Tushum'], [
+              ['Telegram Stars · 500 ★', '412 ta', '52 324 000 so‘m'],
+              ['PUBG Mobile · 325 UC', '308 ta', '19 712 000 so‘m'],
+              ['Telegram Premium · 1 oy', '264 ta', '13 200 000 so‘m']
+            ]) +
+            renderTable('Oxirgi buyurtmalar va to‘lovlar', ['ID', 'Mijoz', 'Summa', 'Holati'], [
+              ['#STG-4821', '@madina_tg', '127 000 so‘m', '<span class="px-2 py-0.5 rounded-full bg-warning text-on-warning text-label-sm">Jarayonda</span>'],
+              ['#STG-4820', '@azizbek_uz', '64 000 so‘m', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Yetkazildi</span>'],
+              ['#STG-4819', '@sharifov_demo', '127 000 so‘m', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Yetkazildi</span>']
+            ]) +
+          '</div>';
+      }
+
+      var moduleViews = {
+        dashboard: renderDashboard,
+        orders: function () {
+          return renderTable('2. Buyurtmalar boshqaruvi (CSV / Excel eksport)', ['ID', 'Mijoz', 'Telegram', 'Mahsulot', 'Summa', 'To‘lov', 'Yetkazish'], [
+            ['#STG-4821', 'Madina A.', '@madina_tg', 'Qirollik Toji', '127 000 so‘m', 'Click · To‘landi', '<span class="px-2 py-0.5 rounded-full bg-warning text-on-warning text-label-sm">Jarayonda</span>'],
+            ['#STG-4820', 'Azizbek K.', '@azizbek_uz', 'PUBG 325 UC', '64 000 so‘m', 'Payme · To‘landi', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Yetkazildi</span>'],
+            ['#STG-4819', 'Sardorbek S.', '@sharifov_demo', 'Stars 500 ★', '127 000 so‘m', 'Uzcard · To‘landi', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Yetkazildi</span>']
+          ], 'Excel / CSV eksport');
+        },
+        products: function () {
+          return renderTable('3. Mahsulotlar va tannarx boshqaruvi', ['Mahsulot', 'Kategoriya', 'Sotuv narxi', 'Tannarx', 'Sof foyda', 'Holati'], [
+            ['Telegram Stars · 50 ★', 'Telegram Stars', '12 700 so‘m', '10 400 so‘m', '2 300 so‘m', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['Telegram Premium · 1 oy', 'Telegram Premium', '50 000 so‘m', '41 000 so‘m', '9 000 so‘m', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['PUBG Mobile · 325 UC', 'PUBG Mobile', '64 000 so‘m', '54 500 so‘m', '9 500 so‘m', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>']
+          ], '+ Yangi mahsulot');
+        },
+        categories: function () {
+          return renderTable('4. Kategoriyalar (Tartib va faollik)', ['Tartib', 'Kategoriya', 'Mahsulotlar soni', 'Holati'], [
+            ['#1', 'Telegram Stars', '8 ta paket', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['#2', 'Telegram Premium', '4 ta tarif', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['#3', 'Telegram Gifts', '4 ta sovg‘a', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['#4', 'PUBG Mobile', '6 ta paket', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['#5', 'Free Fire', '6 ta paket', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['#6', 'Mobile Legends', '6 ta paket', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>']
+          ], '+ Kategoriya qo‘shish');
+        },
+        customers: function () {
+          return renderTable('5. Mijozlar bazasi', ['Ism familiya', 'Telegram', 'Telefon', 'Xaridlar', 'Hamyon', 'Bonus'], [
+            ['Sardorbek Sharifov', '@sharifov_demo', '+998 90 123 45 67', '18 ta · 1.84M so‘m', '425 000 so‘m', '24 500 so‘m'],
+            ['Azizbek Karimov', '@azizbek_uz', '+998 93 456 78 90', '9 ta · 680K so‘m', '120 000 so‘m', '8 200 so‘m']
+          ]);
+        },
+        payments: function () {
+          return renderTable('6. To‘lov operatsiyalari (Payme, Click, Uzum, Paynet, Uzcard, Humo)', ['Tranzaksiya ID', 'Tizim', 'Summa', 'Sana', 'Holati'], [
+            ['TX-994120', 'Payme', '127 000 so‘m', '01.01.2027 14:22', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Muvaffaqiyatli</span>'],
+            ['TX-994119', 'Click', '64 000 so‘m', '01.01.2027 14:15', '<span class="px-2 py-0.5 rounded-full bg-warning text-on-warning text-label-sm">Kutilmoqda</span>'],
+            ['TX-994118', 'Uzum Checkout', '239 000 so‘m', '01.01.2027 13:50', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Muvaffaqiyatli</span>']
+          ]);
+        },
+        wallets: function () {
+          return renderTable('7. Hamyonlar va balans operatsiyalari', ['Mijoz', 'Joriy balans', 'Oxirgi operatsiya', 'Sababi'], [
+            ['@sharifov_demo', '425 000 so‘m', '+200 000 so‘m', 'Uzcard orqali to‘ldirish'],
+            ['@azizbek_uz', '120 000 so‘m', '-64 000 so‘m', 'PUBG 325 UC xaridi']
+          ], 'Balansni tuzatish');
+        },
+        transactions: function () {
+          return renderTable('8. Moliyaviy tranzaksiyalar jurnali', ['ID', 'Turi', 'Summa', 'Mijoz', 'Sana'], [
+            ['TR-5510', 'Xarid', '-127 000 so‘m', '@sharifov_demo', '01.01.2027 14:22'],
+            ['TR-5509', 'Bonus berish', '+5 000 so‘m', '@azizbek_uz', '01.01.2027 13:40'],
+            ['TR-5508', 'Refund', '+50 000 so‘m', '@jasur_tg', '01.01.2027 12:10']
+          ]);
+        },
+        profit: function () {
+          return '<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">' +
+            kpiCard('Umumiy tushum (oylik)', '96 400 000 so‘m', '100% savdo') +
+            kpiCard('Tannarx + Komissiyalar', '77 480 000 so‘m', 'To‘lov va API xarajatlari') +
+            kpiCard('Sof foyda (19.6%)', '18 920 000 so‘m', 'Kunlik o‘rtacha: 630K so‘m', 'text-success') +
+          '</div>' + renderTable('9. Mahsulotlar bo‘yicha foyda', ['Yo‘nalish', 'Tushum', 'Tannarx', 'Sof foyda'], [
+            ['Telegram Stars', '52 324 000 so‘m', '42 800 000 so‘m', '9 524 000 so‘m'],
+            ['O‘yinlarga donat', '28 100 000 so‘m', '22 400 000 so‘m', '5 700 000 so‘m']
+          ], '+ Xarajat qo‘shish');
+        },
+        refunds: function () {
+          return renderTable('10. Refund (Pulni qaytarish) so‘rovlari', ['Buyurtma', 'Mijoz', 'Summa', 'Sababi', 'Holati'], [
+            ['#STG-4790', '@jasur_tg', '50 000 so‘m', 'Noto‘g‘ri username kiritilgan', '<span class="px-2 py-0.5 rounded-full bg-warning text-on-warning text-label-sm">Kutilmoqda</span>']
+          ], 'Tasdiqlash / Rad etish');
+        },
+        promos: function () {
+          return renderTable('11. Promo-kodlar', ['Kod', 'Chegirma', 'Min xarid', 'Limit', 'Muddat', 'Holati'], [
+            ['SHARIFOV10', '10% (maks 25K)', '50 000 so‘m', '142 / 500', '31.01.2027', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['STARS5000', '5 000 so‘m', '100 000 so‘m', '89 / 200', '15.02.2027', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>']
+          ], '+ Yangi promo-kod');
+        },
+        bonuses: function () {
+          return renderTable('12. Bonuslar tizimi va qoidalari', ['Qoida nomi', 'Bonus miqdori', 'Sharti', 'Holati'], [
+            ['Stars xaridi bonusi', '2% cashback', 'Har 100 ★ dan yuqori xarid', 'Faol'],
+            ['Premium bonusi', '5 000 so‘m', '6 va 12 oylik tariflar', 'Faol']
+          ], '+ Qo‘lda bonus berish');
+        },
+        referrals: function () {
+          return renderTable('13. Referral tizimi', ['Taklif qiluvchi', 'Takliflar', 'Xaridlar', 'Berilgan bonus'], [
+            ['@sharifov_demo', '24 nafar', '18 ta xarid', '145 000 so‘m'],
+            ['@azizbek_uz', '12 nafar', '7 ta xarid', '52 000 so‘m']
+          ]);
+        },
+        reviews: function () {
+          return renderTable('14. Mijozlar sharhlari moderatsiyasi', ['Mijoz', 'Mahsulot', 'Baho', 'Matn', 'Holati'], [
+            ['Sardorbek', 'Telegram Stars 500 ★', '5 / 5 ★', '10 soniyada tushdi, rahmat!', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Chop etilgan</span>'],
+            ['Dilshod', 'PUBG 660 UC', '5 / 5 ★', 'Juda tez va ishonchli.', '<span class="px-2 py-0.5 rounded-full bg-warning text-on-warning text-label-sm">Moderatsiyada</span>']
+          ]);
+        },
+        blog: function () {
+          return renderTable('15. Blog va yangiliklar', ['Sarlavha', 'Kategoriya', 'SEO holati', 'Sana'], [
+            ['Telegram Stars nima va qanday ishlaydi?', 'Qo‘llanma', 'Indekslangan', '01.01.2027'],
+            ['PUBG Mobile UC arzon narxda olish usullari', 'O‘yinlar', 'Indekslangan', '28.12.2026']
+          ], '+ Yangi maqola');
+        },
+        delivery: function () {
+          return renderTable('16. Yetkazib berish nazorati', ['Buyurtma', 'Provayder', 'Holat', 'Amal'], [
+            ['#STG-4821', 'Telegram Fragment API', '<span class="px-2 py-0.5 rounded-full bg-warning text-on-warning text-label-sm">Jarayonda</span>', 'Qayta urinish'],
+            ['#STG-4820', 'Midasbuy PUBG API', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Yetkazildi</span>', '—']
+          ]);
+        },
+        support: function () {
+          return renderTable('17. Support markazi (Murojaatlar)', ['Ticket', 'Mijoz', 'Mavzu', 'Muhimlik', 'Operator', 'Holati'], [
+            ['#SUP-204', '@madina_tg', 'Gift yetib kelmadi', 'Yuqori', 'Operator #1', '<span class="px-2 py-0.5 rounded-full bg-warning text-on-warning text-label-sm">Javob kutilmoqda</span>'],
+            ['#SUP-203', '@ali_uz', 'Click to‘lovi tekshiruvi', 'O‘rta', 'Operator #2', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Yopilgan</span>']
+          ]);
+        },
+        tgbot: function () {
+          return '<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">' +
+            kpiCard('Bot holati', 'Faol (@sharifovtg_bot)', 'Webhook: 200 OK', 'text-success') +
+            kpiCard('Bot orqali buyurtmalar', '612 ta (oylik)', '41% umumiy savdodan') +
+            kpiCard('Xatoliklar jurnali', '0 ta xato', 'Oxirgi 24 soat', 'text-success') +
+          '</div>';
+        },
+        admins: function () {
+          return renderTable('19. Administratorlar', ['Ism', 'Login', 'Rol', 'Oxirgi kirish', 'Holati'], [
+            ['Sardorbek Sharifov', 'admin_sharifov', 'Super Admin', 'Hozir onlayn', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>'],
+            ['Jamshid T.', 'jamshid_fin', 'Finance Manager', 'Bugun 12:40', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Faol</span>']
+          ], '+ Administrator qo‘shish');
+        },
+        roles: function () {
+          return renderTable('20. Rollar va ruxsatlar matritsasi', ['Rol', 'Ko‘rish', 'Qo‘shish', 'Tahrirlash', 'O‘chirish', 'Tasdiqlash', 'Eksport'], [
+            ['Super Admin', 'Ha', 'Ha', 'Ha', 'Ha', 'Ha', 'Ha'],
+            ['Administrator', 'Ha', 'Ha', 'Ha', 'Yo‘q', 'Ha', 'Ha'],
+            ['Finance Manager', 'Ha', 'Yo‘q', 'Ha', 'Yo‘q', 'Ha', 'Ha'],
+            ['Order Operator', 'Ha', 'Yo‘q', 'Ha', 'Yo‘q', 'Ha', 'Yo‘q'],
+            ['Support Agent', 'Ha', 'Ha', 'Yo‘q', 'Yo‘q', 'Yo‘q', 'Yo‘q']
+          ]);
+        },
+        reports: function () {
+          return renderTable('21. Biznes hisobotlari (PDF / Excel)', ['Hisobot turi', 'Davr', 'Yaratildi', 'Format'], [
+            ['Savdo va foyda hisoboti', '01.12.2026 - 31.12.2026', '01.01.2027', 'PDF · Excel'],
+            ['To‘lov tizimlari hisoboti', 'Yanvar 2027', '01.01.2027', 'PDF · Excel']
+          ], 'Hisobot yuklab olish');
+        },
+        settings: function () {
+          return renderTable('22. Umumiy sayt sozlamalari', ['Parametr', 'Qiymat'], [
+            ['Sayt nomi', 'Sharifov TG'],
+            ['Telefon / Telegram', '+998 90 123 45 67 · @sharifovtg_bot'],
+            ['Valyuta / Til', 'UZS (so‘m) · O‘zbek (Lotin)']
+          ], 'Saqlash');
+        },
+        paysettings: function () {
+          return renderTable('23. To‘lov shlyuzlari konfiguratsiyasi', ['Shlyuz', 'Merchant ID', 'Rejim', 'Holati'], [
+            ['Payme', '65a8f...91c', 'Production', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Ulangan</span>'],
+            ['Click', '28491', 'Production', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Ulangan</span>'],
+            ['Uzum Checkout', 'UZM-904', 'Production', '<span class="px-2 py-0.5 rounded-full bg-success text-on-success text-label-sm">Ulangan</span>'],
+            ['Paynet', 'PN-4120', 'Test', '<span class="px-2 py-0.5 rounded-full bg-warning text-on-warning text-label-sm">Test rejimi</span>']
+          ]);
+        },
+        security: function () {
+          return renderTable('24. Xavfsizlik va faol sessiyalar', ['Admin', 'IP manzil', '2FA', 'Sessiya holati'], [
+            ['admin_sharifov', '195.158.14.22', 'Yoqilgan', 'Faol (Toshkent)'],
+            ['jamshid_fin', '84.54.82.101', 'Yoqilgan', 'Faol']
+          ], 'Barcha sessiyalarni tugatish');
+        },
+        audit: function () {
+          return renderTable('25. Audit Log (Amallar tarixi)', ['Kim', 'Bo‘lim', 'O‘zgarish', 'Eski → Yangi', 'Vaqt'], [
+            ['admin_sharifov', 'Mahsulotlar', 'Stars 50 ★ narxi', '12 500 → 12 700', '01.01.2027 11:20'],
+            ['jamshid_fin', 'Refundlar', '#STG-4790 tasdiqlandi', 'Kutilmoqda → Tasdiqlandi', '01.01.2027 10:05']
+          ]);
+        },
+        notifications: function () {
+          return renderTable('26. Bildirishnomalar sozlamalari', ['Hodisa', 'Admin Telegram', 'Mijoz Telegram', 'Holati'], [
+            ['Yangi buyurtma', 'Yoqilgan', 'Yoqilgan', 'Faol'],
+            ['To‘lov / Yetkazish xatosi', 'Yoqilgan', 'Yoqilgan', 'Faol']
+          ]);
+        },
+        cms: function () {
+          return renderTable('27. Sayt kontentini boshqarish', ['Blok nomi', 'Oxirgi tahrir', 'Holati'], [
+            ['Bosh sahifa hero banneri', '01.01.2027', 'Nashr qilingan'],
+            ['FAQ va Ommaviy oferta', '29.12.2026', 'Nashr qilingan']
+          ], 'Tahrirlash');
+        },
+        backup: function () {
+          return '<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-md">' +
+            kpiCard('PHP versiyasi', 'PHP 8.3.12', 'OPcache faol', 'text-success') +
+            kpiCard('MySQL holati', 'MySQL 8.0 · Ulangan', 'Ping: 1.2ms', 'text-success') +
+            kpiCard('Disk hajmi', '42.8 GB / 100 GB', 'Cron vazifalari: Faol') +
+            kpiCard('Oxirgi backup', '01.01.2027 04:00', '128 MB · SQL.GZ', 'text-success') +
+          '</div>' + renderTable('28. Backup tarixi', ['Fayl nomi', 'Hajmi', 'Sana', 'Amal'], [
+            ['sharifov_tg_2027_01_01.sql.gz', '128 MB', '01.01.2027 04:00', 'Yuklab olish']
+          ], 'Yangi backup yaratish');
+        }
+      };
+
+      function renderSidebar() {
+        if (!navEl) return;
+        navEl.innerHTML = groups.map(function (g) {
+          return '<div class="flex flex-col gap-1">' +
+            '<p class="px-gutter-sm py-1 font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider">' + g.label + '</p>' +
+            g.items.map(function (it) {
+              var active = it.id === activeId;
+              var cls = active
+                ? 'side-item w-full flex items-center gap-gutter-sm px-gutter-sm py-2 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm text-left'
+                : 'side-item w-full flex items-center gap-gutter-sm px-gutter-sm py-2 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-sm text-left';
+              return '<button type="button" data-mid="' + it.id + '" data-mnum="' + it.num + '" data-mtitle="' + it.title + '" class="' + cls + '">' +
+                '<span class="material-symbols-outlined text-[18px] shrink-0">' + it.icon + '</span>' +
+                '<span class="truncate">' + it.num + '. ' + it.title + '</span>' +
+              '</button>';
+            }).join('') +
+          '</div>';
+        }).join('');
+
+        navEl.querySelectorAll('.side-item').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            activeId = btn.getAttribute('data-mid');
+            if (badgeEl) badgeEl.textContent = btn.getAttribute('data-mnum') + ' / 28';
+            if (titleEl) titleEl.textContent = btn.getAttribute('data-mtitle');
+            renderSidebar();
+            renderWorkspace();
+          });
+        });
+      }
+
+      function renderWorkspace() {
+        if (!wsEl) return;
+        var fn = moduleViews[activeId] || renderDashboard;
+        wsEl.innerHTML = fn();
+      }
+
+      renderSidebar();
+      renderWorkspace();
+    })();
+  </script>
+
+
+</body></html>

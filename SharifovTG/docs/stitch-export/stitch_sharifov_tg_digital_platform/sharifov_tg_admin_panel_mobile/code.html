@@ -1,0 +1,506 @@
+<!DOCTYPE html><html lang="uz" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharifov TG — Admin panel (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#171B27',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D7D9E9',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EBEDFE',
+        'light-surface-container-high': '#E5E7F8',
+        'light-surface-container-highest': '#DFE2F2',
+        'light-on-surface': '#171B27',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2C303C',
+        'light-inverse-on-surface': '#EEF0FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F131E',
+        'dark-on-background': '#DFE2F2',
+        'dark-surface': '#0F131E',
+        'dark-surface-dim': '#0A0E19',
+        'dark-surface-bright': '#353945',
+        'dark-surface-container-lowest': '#0A0E19',
+        'dark-surface-container-low': '#171B27',
+        'dark-surface-container': '#1B1F2B',
+        'dark-surface-container-high': '#262A36',
+        'dark-surface-container-highest': '#313441',
+        'dark-on-surface': '#DFE2F2',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#DFE2F2',
+        'dark-inverse-on-surface': '#2C303C',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jost"', 'sans-serif'],
+        'headline': ['"Jost"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <div class="min-h-[884px] flex flex-col pb-20" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Mobile Admin Top Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <button id="m-drawer-toggle" type="button" aria-label="28 ta modul menyusi" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant shrink-0">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+          <div class="min-w-0">
+            <p id="m-mod-title" data-design-text-token="title-md" class="font-display text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Dashboard</p>
+            <p id="m-mod-badge" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary">Admin · 1 / 28</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <button id="mobile-theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mavzuni almashtirish" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <span id="mobile-theme-icon" class="material-symbols-outlined text-[18px]">light_mode</span>
+          </button>
+          <a href="../bosh-sahifa-mobile/BoshSahifaMobile.html" aria-label="Saytga qaytish" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Collapsible 28-Module Drawer -->
+      <nav id="m-admin-drawer" hidden aria-label="Barcha 28 modul" class="max-h-[618px] overflow-y-auto px-gutter-md py-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col gap-gutter-md" data-stitch-vh="max-h-[618px]===max-h-[70vh]">
+        <!-- Populated by script -->
+      </nav>
+    </header>
+
+    <!-- Dynamic Mobile Workspace -->
+    <main id="m-admin-workspace" class="flex-1 flex flex-col gap-gutter-md px-gutter-md py-gutter-lg">
+      <!-- Populated by script -->
+    </main>
+
+    <!-- Mobile Admin Bottom Dock -->
+    <nav aria-label="Tezkor admin navigatsiya" class="fixed bottom-0 inset-x-0 z-40 h-16 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-4">
+      <button type="button" data-quick="dashboard" class="m-dock-btn flex flex-col items-center justify-center gap-0.5 text-light-primary dark:text-dark-primary">
+        <span class="material-symbols-outlined text-[20px]">dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Asosiy</span>
+      </button>
+      <button type="button" data-quick="orders" class="m-dock-btn flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[20px]">receipt_long</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Buyurtma</span>
+      </button>
+      <button type="button" data-quick="customers" class="m-dock-btn flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[20px]">group</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Mijozlar</span>
+      </button>
+      <button type="button" id="m-dock-all" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[20px]">apps</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">28 modul</span>
+      </button>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var toggle = document.getElementById('mobile-theme-toggle');
+      var icon = document.getElementById('mobile-theme-icon');
+      if (toggle && icon) {
+        toggle.addEventListener('click', function () {
+          var isDark = html.classList.toggle('dark');
+          icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        });
+      }
+
+      var drawer = document.getElementById('m-admin-drawer');
+      var drawerBtn = document.getElementById('m-drawer-toggle');
+      var dockAllBtn = document.getElementById('m-dock-all');
+      if (drawerBtn && drawer) {
+        drawerBtn.addEventListener('click', function () {
+          drawer.hidden = !drawer.hidden;
+        });
+      }
+      if (dockAllBtn && drawer) {
+        dockAllBtn.addEventListener('click', function () {
+          drawer.hidden = !drawer.hidden;
+        });
+      }
+
+      var groups = [
+        {
+          label: 'Asosiy',
+          items: [
+            { id: 'dashboard', num: 1, title: 'Dashboard' },
+            { id: 'orders', num: 2, title: 'Buyurtmalar' },
+            { id: 'products', num: 3, title: 'Mahsulotlar' },
+            { id: 'categories', num: 4, title: 'Kategoriyalar' },
+            { id: 'customers', num: 5, title: 'Mijozlar' }
+          ]
+        },
+        {
+          label: 'Moliya va To‘lovlar',
+          items: [
+            { id: 'payments', num: 6, title: 'To‘lovlar' },
+            { id: 'wallets', num: 7, title: 'Hamyonlar' },
+            { id: 'transactions', num: 8, title: 'Tranzaksiyalar' },
+            { id: 'profit', num: 9, title: 'Foyda va xarajatlar' },
+            { id: 'refunds', num: 10, title: 'Refundlar' }
+          ]
+        },
+        {
+          label: 'Marketing va Kontent',
+          items: [
+            { id: 'promos', num: 11, title: 'Promo-kodlar' },
+            { id: 'bonuses', num: 12, title: 'Bonuslar' },
+            { id: 'referrals', num: 13, title: 'Referral tizimi' },
+            { id: 'reviews', num: 14, title: 'Sharhlar' },
+            { id: 'blog', num: 15, title: 'Blog' }
+          ]
+        },
+        {
+          label: 'Operatsiyalar',
+          items: [
+            { id: 'delivery', num: 16, title: 'Yetkazib berish' },
+            { id: 'support', num: 17, title: 'Support markazi' },
+            { id: 'tgbot', num: 18, title: 'Telegram Bot' }
+          ]
+        },
+        {
+          label: 'Xodimlar va Hisobotlar',
+          items: [
+            { id: 'admins', num: 19, title: 'Administratorlar' },
+            { id: 'roles', num: 20, title: 'Rollar va ruxsatlar' },
+            { id: 'reports', num: 21, title: 'Hisobotlar' }
+          ]
+        },
+        {
+          label: 'Sozlamalar va Tizim',
+          items: [
+            { id: 'settings', num: 22, title: 'Umumiy sozlamalar' },
+            { id: 'paysettings', num: 23, title: 'To‘lov sozlamalari' },
+            { id: 'security', num: 24, title: 'Xavfsizlik' },
+            { id: 'audit', num: 25, title: 'Audit Log' },
+            { id: 'notifications', num: 26, title: 'Bildirishnomalar' },
+            { id: 'cms', num: 27, title: 'Sayt kontenti' },
+            { id: 'backup', num: 28, title: 'Backup va tizim' }
+          ]
+        }
+      ];
+
+      var activeId = 'dashboard';
+      var wsEl = document.getElementById('m-admin-workspace');
+      var titleEl = document.getElementById('m-mod-title');
+      var badgeEl = document.getElementById('m-mod-badge');
+
+      function mKpi(label, val, cls) {
+        return '<div class="p-gutter-sm rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-0.5">' +
+          '<span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">' + label + '</span>' +
+          '<span class="font-mono text-title-md ' + (cls || 'text-light-on-surface dark:text-dark-on-surface') + ' tabular-nums">' + val + '</span>' +
+        '</div>';
+      }
+
+      function mCards(heading, list) {
+        return '<div class="flex flex-col gap-gutter-sm">' +
+          '<h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">' + heading + '</h2>' +
+          list.map(function (it) {
+            return '<article class="p-gutter-sm rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">' +
+              '<div class="min-w-0"><p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">' + it[0] + '</p>' +
+              '<p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate">' + it[1] + '</p></div>' +
+              '<div class="text-right shrink-0"><p class="font-mono text-mono-sm text-light-primary dark:text-dark-primary tabular-nums">' + it[2] + '</p>' +
+              (it[3] ? '<span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">' + it[3] + '</span>' : '') +
+              '</div></article>';
+          }).join('') +
+        '</div>';
+      }
+
+      function renderMobileModule() {
+        if (!wsEl) return;
+        if (activeId === 'dashboard') {
+          wsEl.innerHTML =
+            '<div class="grid grid-cols-2 gap-gutter-sm">' +
+              mKpi('Bugungi tushum', '4 820 000 so‘m', 'text-light-primary dark:text-dark-primary') +
+              mKpi('Oylik tushum', '96 400 000 so‘m', 'text-light-secondary dark:text-dark-secondary') +
+              mKpi('Sof foyda', '18 920 000 so‘m', 'text-success') +
+              mKpi('Buyurtmalar', '4 218 ta') +
+              mKpi('Kutilmoqda', '6 ta', 'text-warning') +
+              mKpi('Jami mijozlar', '1 284 nafar') +
+            '</div>' +
+            '<div class="p-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">' +
+              '<p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Savdo grafigi (7 kun)</p>' +
+              '<div class="grid grid-cols-7 gap-1 items-end h-24 pt-2">' +
+                ['h-10', 'h-12', 'h-16', 'h-14', 'h-20', 'h-24', 'h-16'].map(function (h) {
+                  return '<div class="w-full ' + h + ' rounded-t-sm bg-light-primary-container dark:bg-dark-primary-container"></div>';
+                }).join('') +
+              '</div>' +
+            '</div>' +
+            mCards('Oxirgi buyurtmalar', [
+              ['Qirollik Toji (Gift)', '#STG-4821 · @madina_tg', '127 000 so‘m', 'Jarayonda'],
+              ['PUBG Mobile 660 UC', '#STG-4820 · 5123456789', '127 000 so‘m', 'Yetkazildi'],
+              ['Telegram Stars 500 ★', '#STG-4819 · @sharifov_demo', '127 000 so‘m', 'Yetkazildi']
+            ]);
+          return;
+        }
+
+        var moduleSamples = {
+          orders: mCards('2. Buyurtmalar ro‘yxati', [
+            ['#STG-4821 · Qirollik Toji', '@madina_tg · Click', '127 000 so‘m', 'Jarayonda'],
+            ['#STG-4820 · PUBG 660 UC', '5123456789 · Uzcard', '127 000 so‘m', 'Yetkazildi'],
+            ['#STG-4819 · Stars 500 ★', '@sharifov_demo · Payme', '127 000 so‘m', 'Yetkazildi']
+          ]),
+          products: mCards('3. Mahsulotlar va tannarx', [
+            ['Telegram Stars 50 ★', 'Tannarx: 10 400 so‘m', '12 700 so‘m', 'Foyda: 2 300'],
+            ['Telegram Premium 1 oy', 'Tannarx: 41 000 so‘m', '50 000 so‘m', 'Foyda: 9 000'],
+            ['PUBG Mobile 325 UC', 'Tannarx: 54 500 so‘m', '64 000 so‘m', 'Foyda: 9 500']
+          ]),
+          categories: mCards('4. Kategoriyalar (6 ta)', [
+            ['Telegram Stars', '8 ta paket · Tartib #1', 'Faol'],
+            ['Telegram Premium', '4 ta tarif · Tartib #2', 'Faol'],
+            ['PUBG / Free Fire / MLBB', '18 ta paket · Tartib #4-6', 'Faol']
+          ]),
+          customers: mCards('5. Mijozlar bazasi', [
+            ['Sardorbek Sharifov', '@sharifov_demo · 18 xarid', '425 000 so‘m', 'Bonus: 24 500'],
+            ['Azizbek Karimov', '@azizbek_uz · 9 xarid', '120 000 so‘m', 'Bonus: 8 200']
+          ]),
+          payments: mCards('6. To‘lov operatsiyalari', [
+            ['TX-994120 · Payme', '01.01.2027 14:22', '127 000 so‘m', 'Muvaffaqiyatli'],
+            ['TX-994119 · Click', '01.01.2027 14:15', '64 000 so‘m', 'Kutilmoqda']
+          ]),
+          wallets: mCards('7. Hamyonlar', [
+            ['@sharifov_demo', 'Uzcard to‘ldirish', '425 000 so‘m', 'Faol'],
+            ['@azizbek_uz', 'PUBG 325 UC xaridi', '120 000 so‘m', 'Faol']
+          ]),
+          transactions: mCards('8. Tranzaksiyalar', [
+            ['TR-5510 · Xarid', '@sharifov_demo', '-127 000 so‘m', '01.01.2027'],
+            ['TR-5508 · Refund', '@jasur_tg', '+50 000 so‘m', '01.01.2027']
+          ]),
+          profit: mCards('9. Foyda va xarajatlar', [
+            ['Oylik tushum', '100% savdo', '96 400 000 so‘m', 'Yanvar'],
+            ['Sof foyda (19.6%)', 'Tannarx ayrilgan', '18 920 000 so‘m', 'Kunlik: 630K']
+          ]),
+          refunds: mCards('10. Refund so‘rovlari', [
+            ['#STG-4790 · @jasur_tg', 'Noto‘g‘ri username', '50 000 so‘m', 'Kutilmoqda']
+          ]),
+          promos: mCards('11. Promo-kodlar', [
+            ['SHARIFOV10', '142 / 500 ishlatildi', '10% chegirma', 'Faol'],
+            ['STARS5000', '89 / 200 ishlatildi', '5 000 so‘m', 'Faol']
+          ]),
+          bonuses: mCards('12. Bonuslar tizimi', [
+            ['Stars xaridi bonusi', '100 ★ dan yuqori', '2% cashback', 'Faol'],
+            ['Premium bonusi', '6 va 12 oy', '5 000 so‘m', 'Faol']
+          ]),
+          referrals: mCards('13. Referral tizimi', [
+            ['@sharifov_demo', '24 ta taklif · 18 xarid', '145 000 so‘m', 'Top #1']
+          ]),
+          reviews: mCards('14. Mijozlar sharhlari', [
+            ['Sardorbek · Stars 500 ★', '10 soniyada tushdi!', '5 / 5 ★', 'Chop etilgan']
+          ]),
+          blog: mCards('15. Blog maqolalari', [
+            ['Telegram Stars qo‘llanmasi', 'SEO indekslangan', '01.01.2027', 'Nashrda']
+          ]),
+          delivery: mCards('16. Yetkazib berish', [
+            ['#STG-4821 · Fragment API', 'Qirollik Toji', 'Jarayonda', 'Qayta urinish']
+          ]),
+          support: mCards('17. Support markazi', [
+            ['#SUP-204 · @madina_tg', 'Yuqori muhimlik', 'Ochiq', 'Operator #1']
+          ]),
+          tgbot: mCards('18. Telegram Bot (@sharifovtg_bot)', [
+            ['Webhook holati', '200 OK · 0 xato', '612 buyurtma', 'Faol']
+          ]),
+          admins: mCards('19. Administratorlar', [
+            ['Sardorbek Sharifov', 'admin_sharifov', 'Super Admin', 'Onlayn']
+          ]),
+          roles: mCards('20. Rollar va ruxsatlar', [
+            ['Super Admin / Finance / Operator', 'To‘liq va cheklangan ruxsatlar', '5 ta rol', 'Faol']
+          ]),
+          reports: mCards('21. Hisobotlar (PDF / Excel)', [
+            ['Savdo va foyda hisoboti', 'Dekabr 2026', 'PDF · Excel', 'Tayyor']
+          ]),
+          settings: mCards('22. Umumiy sozlamalar', [
+            ['Sharifov TG', 'UZS · O‘zbek (Lotin)', '@sharifovtg_bot', 'Saqlangan']
+          ]),
+          paysettings: mCards('23. To‘lov sozlamalari', [
+            ['Payme / Click / Uzum', 'Production rejimi', '3 ta ulangan', 'Faol']
+          ]),
+          security: mCards('24. Xavfsizlik va sessiyalar', [
+            ['admin_sharifov · 2FA yoqilgan', 'IP: 195.158.14.22', 'Faol sessiya', 'Himoyalangan']
+          ]),
+          audit: mCards('25. Audit Log', [
+            ['Stars 50 ★ narx o‘zgarishi', '12 500 → 12 700', 'admin_sharifov', '11:20']
+          ]),
+          notifications: mCards('26. Bildirishnomalar', [
+            ['Yangi buyurtma va xatoliklar', 'Telegram orqali', 'Faol', '24/7']
+          ]),
+          cms: mCards('27. Sayt kontenti', [
+            ['Hero banneri va FAQ', '01.01.2027', 'Nashrda']
+          ]),
+          backup: mCards('28. Backup va tizim holati', [
+            ['PHP 8.3 · MySQL 8.0', '42.8 / 100 GB disk', '128 MB SQL.GZ', 'Barqaror']
+          ])
+        };
+
+        wsEl.innerHTML = moduleSamples[activeId] || '';
+      }
+
+      function renderDrawer() {
+        if (!drawer) return;
+        drawer.innerHTML = groups.map(function (g) {
+          return '<div class="flex flex-col gap-1">' +
+            '<p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase">' + g.label + '</p>' +
+            '<div class="grid grid-cols-2 gap-1">' +
+              g.items.map(function (it) {
+                var active = it.id === activeId;
+                var cls = active
+                  ? 'm-mod-btn text-left px-2.5 py-2 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm truncate'
+                  : 'm-mod-btn text-left px-2.5 py-2 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-sm truncate';
+                return '<button type="button" data-mid="' + it.id + '" data-mnum="' + it.num + '" data-mtitle="' + it.title + '" class="' + cls + '">' + it.num + '. ' + it.title + '</button>';
+              }).join('') +
+            '</div></div>';
+        }).join('');
+
+        drawer.querySelectorAll('.m-mod-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            selectModule(btn.getAttribute('data-mid'), btn.getAttribute('data-mnum'), btn.getAttribute('data-mtitle'));
+            drawer.hidden = true;
+          });
+        });
+      }
+
+      function selectModule(id, num, title) {
+        activeId = id;
+        if (titleEl) titleEl.textContent = title;
+        if (badgeEl) badgeEl.textContent = 'Admin · ' + num + ' / 28';
+        renderDrawer();
+        renderMobileModule();
+      }
+
+      document.querySelectorAll('.m-dock-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var q = btn.getAttribute('data-quick');
+          var map = { dashboard: ['1', 'Dashboard'], orders: ['2', 'Buyurtmalar'], customers: ['5', 'Mijozlar'] };
+          if (map[q]) selectModule(q, map[q][0], map[q][1]);
+        });
+      });
+
+      renderDrawer();
+      renderMobileModule();
+    })();
+  </script>
+
+
+</body></html>

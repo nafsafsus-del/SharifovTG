@@ -1,0 +1,595 @@
+<!DOCTYPE html><html lang="uz" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharifov TG — O‘yinlarga donat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#171B27',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D7D9E9',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EBEDFE',
+        'light-surface-container-high': '#E5E7F8',
+        'light-surface-container-highest': '#DFE2F2',
+        'light-on-surface': '#171B27',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2C303C',
+        'light-inverse-on-surface': '#EEF0FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F131E',
+        'dark-on-background': '#DFE2F2',
+        'dark-surface': '#0F131E',
+        'dark-surface-dim': '#0A0E19',
+        'dark-surface-bright': '#353945',
+        'dark-surface-container-lowest': '#0A0E19',
+        'dark-surface-container-low': '#171B27',
+        'dark-surface-container': '#1B1F2B',
+        'dark-surface-container-high': '#262A36',
+        'dark-surface-container-highest': '#313441',
+        'dark-on-surface': '#DFE2F2',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#DFE2F2',
+        'dark-inverse-on-surface': '#2C303C',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jost"', 'sans-serif'],
+        'headline': ['"Jost"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Navigation Bar (Shell Parity) -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../bosh-sahifa/BoshSahifa.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary rounded-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 4L3 11.5L9.5 14L17.5 7.5L11.5 15.5L17 20L21 4Z" fill="currentColor"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tracking-tight whitespace-nowrap">Sharifov TG</span>
+        </a>
+
+        <nav aria-label="Asosiy navigatsiya" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../telegram-stars/TelegramStars.html" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Telegram Stars</a>
+          <a href="../telegram-premium/TelegramPremium.html" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Telegram Premium</a>
+          <a href="../telegram-gifts/TelegramGifts.html" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Telegram Gifts</a>
+          <a href="#games" aria-current="page" class="font-label text-label-md text-light-primary dark:text-dark-primary whitespace-nowrap">O‘yinlarga donat</a>
+          <a href="#paketlar" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Narxlar</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#biz-haqimizda" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Biz haqimizda</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#yordam" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Yordam</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mavzuni almashtirish" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]">light_mode</span>
+          </button>
+
+          <a href="#kirish" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest whitespace-nowrap">
+            <span data-design-text-token="label-md">Kirish</span>
+          </a>
+
+          <a href="#royxatdan-otish" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary dark:hover:bg-dark-primary dark:hover:text-dark-on-primary whitespace-nowrap">
+            <span data-design-text-token="label-md">Ro‘yxatdan o‘tish</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Hero Banner -->
+      <section class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+        <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">sports_esports</span>
+              <span data-design-text-token="label-sm">Akkaunt parolisiz · Faqat ID orqali</span>
+            </span>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface dark:text-dark-on-surface text-balance">
+              O‘yinlarga tezkor donat
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              PUBG Mobile UC, Free Fire Diamonds va Mobile Legends Diamonds paketlarini bir necha soniyada hisobingizga tushiring.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant shrink-0">
+            <span class="material-symbols-outlined text-[24px] text-success" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Avtomatik yetkazish</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">O‘rtacha tushish vaqti: 10 soniya</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Game Selector Cards -->
+      <section id="games" class="max-w-[1280px] mx-auto px-page-margin pt-gutter-xl pb-gutter-md">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <!-- PUBG Mobile -->
+          <button type="button" data-game="pubg" class="game-tab text-left flex items-center gap-gutter-md p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-primary dark:border-dark-primary transition-colors duration-state-change">
+            <img src="images/image_1.png" alt="PUBG Mobile UC" class="w-16 h-16 rounded-md object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">PUBG Mobile UC</h2>
+                <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary game-check">check_circle</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Global · Player ID orqali</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary tabular-nums mt-0.5">13 500 so‘mdan</p>
+            </div>
+          </button>
+
+          <!-- Free Fire -->
+          <button type="button" data-game="freefire" class="game-tab text-left flex items-center gap-gutter-md p-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+            <img src="images/image_2.png" alt="Free Fire Diamonds" class="w-16 h-16 rounded-md object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Free Fire Diamonds</h2>
+                <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary game-check hidden">check_circle</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Barcha serverlar · Player ID</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums mt-0.5">13 000 so‘mdan</p>
+            </div>
+          </button>
+
+          <!-- Mobile Legends -->
+          <button type="button" data-game="mlbb" class="game-tab text-left flex items-center gap-gutter-md p-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+            <img src="images/image_3.png" alt="Mobile Legends Diamonds" class="w-16 h-16 rounded-md object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Mobile Legends</h2>
+                <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary game-check hidden">check_circle</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Diamonds · User ID + Zone ID</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums mt-0.5">22 000 so‘mdan</p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Packages Grid + Order Summary -->
+      <section id="paketlar" class="max-w-[1280px] mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Active Game Packages -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div>
+              <h2 id="active-game-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
+                PUBG Mobile UC paketlari
+              </h2>
+              <p id="active-game-sub" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Kerakli UC miqdorini tanlang — bonus UC avtomatik qo‘shiladi.
+              </p>
+            </div>
+            <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm whitespace-nowrap">
+              6 ta paket
+            </span>
+          </div>
+
+          <div id="packages-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Populated by script (with PUBG default rendered in HTML as fallback) -->
+            <button type="button" data-pkg-idx="0" class="pkg-card text-left h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Boshlang‘ich</span>
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">60 UC</span>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">13 500 so‘m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant">arrow_forward</span>
+              </div>
+            </button>
+
+            <button type="button" data-pkg-idx="1" class="pkg-card text-left h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-primary dark:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="self-start px-2.5 py-0.5 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">Mashhur</span>
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">325 UC</span>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums">64 000 so‘m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+              </div>
+            </button>
+
+            <button type="button" data-pkg-idx="2" class="pkg-card text-left h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">+60 Bonus UC</span>
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">660 UC</span>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">127 000 so‘m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant">arrow_forward</span>
+              </div>
+            </button>
+
+            <button type="button" data-pkg-idx="3" class="pkg-card text-left h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">+300 Bonus UC</span>
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">1 800 UC</span>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">318 000 so‘m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant">arrow_forward</span>
+              </div>
+            </button>
+
+            <button type="button" data-pkg-idx="4" class="pkg-card text-left h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">+850 Bonus UC</span>
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">3 850 UC</span>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">635 000 so‘m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant">arrow_forward</span>
+              </div>
+            </button>
+
+            <button type="button" data-pkg-idx="5" class="pkg-card text-left h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary dark:text-dark-secondary">Eng foydali</span>
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">8 100 UC</span>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">1 270 000 so‘m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant">arrow_forward</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Order Form & Summary -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 p-gutter-lg rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Buyurtma tafsiloti</h3>
+            <span id="summary-game-badge" data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">PUBG Mobile</span>
+          </div>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span id="player-id-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Player ID (UID)</span>
+            <input id="player-id-input" type="text" inputmode="numeric" placeholder="Masalan: 5123456789" class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary focus:outline-none tabular-nums">
+          </label>
+
+          <label id="zone-id-wrap" hidden data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Zone / Server ID</span>
+            <input id="zone-id-input" type="text" inputmode="numeric" placeholder="Masalan: 2345" class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary focus:outline-none tabular-nums">
+          </label>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Tanlangan paket</span>
+              <span id="summary-pkg-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface tabular-nums">325 UC</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">To‘lov usuli</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Uzcard / Humo / Click</span>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Jami to‘lov</span>
+              <span id="summary-pkg-price" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-primary dark:text-dark-primary tabular-nums">64 000 so‘m</span>
+            </div>
+          </div>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary dark:hover:bg-dark-primary dark:hover:text-dark-on-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_cart_checkout</span>
+            <span data-design-text-token="label-lg">Xarid qilish</span>
+          </button>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-center">
+            Buyurtma raqami to‘lovdan so‘ng darhol beriladi.
+          </p>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface">Sharifov TG</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Telegram Stars, Premium, Gifts va o‘yinlarga donat xizmati. Uzcard va Humo orqali tezkor to‘lov.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Xizmatlar</h4>
+          <a href="../telegram-stars/TelegramStars.html" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Telegram Stars</a>
+          <a href="../telegram-premium/TelegramPremium.html" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Telegram Premium</a>
+          <a href="../telegram-gifts/TelegramGifts.html" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Telegram Gifts</a>
+          <a href="#games" class="font-body text-body-sm text-light-primary dark:text-dark-primary">O‘yinlarga donat</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Platforma</h4>
+          <a href="#paketlar" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Narxlar</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#biz-haqimizda" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Biz haqimizda</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#yordam" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Yordam markazi</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Aloqa</h4>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Telegram: @sharifovtg_bot</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Qo‘llab-quvvatlash: 24/7</span>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant dark:border-dark-outline-variant py-gutter-md text-center">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">© 2027 Sharifov TG. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      var icon = document.getElementById('theme-icon');
+      if (toggle && icon) {
+        toggle.addEventListener('click', function () {
+          var isDark = html.classList.toggle('dark');
+          icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        });
+      }
+
+      var catalog = {
+        pubg: {
+          badge: 'PUBG Mobile',
+          heading: 'PUBG Mobile UC paketlari',
+          sub: 'Kerakli UC miqdorini tanlang — bonus UC avtomatik qo‘shiladi.',
+          idLabel: 'Player ID (UID)',
+          idPlaceholder: 'Masalan: 5123456789',
+          needsZone: false,
+          defaultIdx: 1,
+          packages: [
+            { tag: 'Boshlang‘ich', name: '60 UC', price: '13 500 so‘m' },
+            { tag: 'Mashhur', name: '325 UC', price: '64 000 so‘m', popular: true },
+            { tag: '+60 Bonus UC', name: '660 UC', price: '127 000 so‘m' },
+            { tag: '+300 Bonus UC', name: '1 800 UC', price: '318 000 so‘m' },
+            { tag: '+850 Bonus UC', name: '3 850 UC', price: '635 000 so‘m' },
+            { tag: 'Eng foydali', name: '8 100 UC', price: '1 270 000 so‘m' }
+          ]
+        },
+        freefire: {
+          badge: 'Free Fire',
+          heading: 'Free Fire Diamonds paketlari',
+          sub: 'Barcha hududlar uchun Diamonds — bir zumda hisobga tushadi.',
+          idLabel: 'Player ID',
+          idPlaceholder: 'Masalan: 2458910324',
+          needsZone: false,
+          defaultIdx: 2,
+          packages: [
+            { tag: 'Boshlang‘ich', name: '100 Diamonds', price: '13 000 so‘m' },
+            { tag: 'Tezkor', name: '310 Diamonds', price: '38 500 so‘m' },
+            { tag: 'Mashhur', name: '520 Diamonds', price: '64 000 so‘m', popular: true },
+            { tag: '+10% Bonus', name: '1 060 Diamonds', price: '127 000 so‘m' },
+            { tag: 'Pro to‘plam', name: '2 180 Diamonds', price: '254 000 so‘m' },
+            { tag: 'Eng foydali', name: '5 600 Diamonds', price: '635 000 so‘m' }
+          ]
+        },
+        mlbb: {
+          badge: 'Mobile Legends',
+          heading: 'Mobile Legends Diamonds paketlari',
+          sub: 'User ID va Zone ID ni kiriting — Diamonds darhol yuboriladi.',
+          idLabel: 'User ID',
+          idPlaceholder: 'Masalan: 123456789',
+          needsZone: true,
+          defaultIdx: 2,
+          packages: [
+            { tag: 'Boshlang‘ich', name: '86 Diamonds', price: '22 000 so‘m' },
+            { tag: 'Qulay', name: '172 Diamonds', price: '43 000 so‘m' },
+            { tag: 'Mashhur', name: '257 Diamonds', price: '64 000 so‘m', popular: true },
+            { tag: '+50 Bonus', name: '706 Diamonds', price: '172 000 so‘m' },
+            { tag: 'Katta paket', name: '1 412 Diamonds', price: '340 000 so‘m' },
+            { tag: 'Eng foydali', name: '2 195 Diamonds', price: '525 000 so‘m' }
+          ]
+        }
+      };
+
+      var currentGame = 'pubg';
+      var currentPkgIdx = 1;
+
+      var tabs = document.querySelectorAll('.game-tab');
+      var grid = document.getElementById('packages-grid');
+      var headingEl = document.getElementById('active-game-heading');
+      var subEl = document.getElementById('active-game-sub');
+      var badgeEl = document.getElementById('summary-game-badge');
+      var idLabelEl = document.getElementById('player-id-label');
+      var idInputEl = document.getElementById('player-id-input');
+      var zoneWrapEl = document.getElementById('zone-id-wrap');
+      var pkgNameEl = document.getElementById('summary-pkg-name');
+      var pkgPriceEl = document.getElementById('summary-pkg-price');
+
+      function renderPackages() {
+        var game = catalog[currentGame];
+        if (!grid) return;
+        grid.innerHTML = game.packages.map(function (pkg, idx) {
+          var active = idx === currentPkgIdx;
+          var cardClass = active
+            ? 'pkg-card text-left h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-primary dark:border-dark-primary transition-colors duration-state-change'
+            : 'pkg-card text-left h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change';
+          var tagClass = pkg.popular
+            ? 'self-start px-2.5 py-0.5 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm'
+            : 'font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant';
+          var priceClass = active
+            ? 'font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums'
+            : 'font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums';
+          var iconName = active ? 'check_circle' : 'arrow_forward';
+          var iconClass = active
+            ? 'material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary'
+            : 'material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant';
+
+          return '<button type="button" data-pkg-idx="' + idx + '" class="' + cardClass + '">' +
+            '<div class="flex flex-col gap-gutter-xs">' +
+              '<span data-design-text-token="label-sm" class="' + tagClass + '">' + pkg.tag + '</span>' +
+              '<span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">' + pkg.name + '</span>' +
+            '</div>' +
+            '<div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">' +
+              '<span data-design-text-token="mono-md" class="' + priceClass + '">' + pkg.price + '</span>' +
+              '<span class="' + iconClass + '">' + iconName + '</span>' +
+            '</div>' +
+          '</button>';
+        }).join('');
+
+        var selected = game.packages[currentPkgIdx];
+        if (pkgNameEl) pkgNameEl.textContent = selected.name;
+        if (pkgPriceEl) pkgPriceEl.textContent = selected.price;
+
+        grid.querySelectorAll('.pkg-card').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            currentPkgIdx = parseInt(btn.getAttribute('data-pkg-idx'), 10);
+            renderPackages();
+          });
+        });
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          currentGame = tab.getAttribute('data-game');
+          var game = catalog[currentGame];
+          currentPkgIdx = game.defaultIdx;
+
+          tabs.forEach(function (t) {
+            var isSelected = t.getAttribute('data-game') === currentGame;
+            var check = t.querySelector('.game-check');
+            if (isSelected) {
+              t.classList.remove('border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container-low');
+              t.classList.add('border-2', 'border-light-primary', 'dark:border-dark-primary', 'bg-light-surface-container', 'dark:bg-dark-surface-container');
+              if (check) check.classList.remove('hidden');
+            } else {
+              t.classList.remove('border-2', 'border-light-primary', 'dark:border-dark-primary', 'bg-light-surface-container', 'dark:bg-dark-surface-container');
+              t.classList.add('border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container-low');
+              if (check) check.classList.add('hidden');
+            }
+          });
+
+          if (headingEl) headingEl.textContent = game.heading;
+          if (subEl) subEl.textContent = game.sub;
+          if (badgeEl) badgeEl.textContent = game.badge;
+          if (idLabelEl) idLabelEl.textContent = game.idLabel;
+          if (idInputEl) idInputEl.placeholder = game.idPlaceholder;
+          if (zoneWrapEl) zoneWrapEl.hidden = !game.needsZone;
+
+          renderPackages();
+        });
+      });
+
+      renderPackages();
+    })();
+  </script>
+
+
+</body></html>

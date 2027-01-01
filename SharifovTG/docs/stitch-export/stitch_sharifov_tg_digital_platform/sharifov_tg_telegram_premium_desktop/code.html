@@ -1,0 +1,600 @@
+<!DOCTYPE html><html lang="uz" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharifov TG — Telegram Premium tariflari</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#171B27',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D7D9E9',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EBEDFE',
+        'light-surface-container-high': '#E5E7F8',
+        'light-surface-container-highest': '#DFE2F2',
+        'light-on-surface': '#171B27',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2C303C',
+        'light-inverse-on-surface': '#EEF0FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F131E',
+        'dark-on-background': '#DFE2F2',
+        'dark-surface': '#0F131E',
+        'dark-surface-dim': '#0A0E19',
+        'dark-surface-bright': '#353945',
+        'dark-surface-container-lowest': '#0A0E19',
+        'dark-surface-container-low': '#171B27',
+        'dark-surface-container': '#1B1F2B',
+        'dark-surface-container-high': '#262A36',
+        'dark-surface-container-highest': '#313441',
+        'dark-on-surface': '#DFE2F2',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#DFE2F2',
+        'dark-inverse-on-surface': '#2C303C',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jost"', 'sans-serif'],
+        'headline': ['"Jost"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Navigation Bar (Shell Parity with Bosh sahifa) -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../bosh-sahifa/BoshSahifa.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary rounded-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 4L3 11.5L9.5 14L17.5 7.5L11.5 15.5L17 20L21 4Z" fill="currentColor"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface tracking-tight whitespace-nowrap">Sharifov TG</span>
+        </a>
+
+        <nav aria-label="Asosiy navigatsiya" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../bosh-sahifa/BoshSahifa.html#stars" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Telegram Stars</a>
+          <a href="#tariflar" aria-current="page" class="font-label text-label-md text-light-primary dark:text-dark-primary whitespace-nowrap">Telegram Premium</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#gifts" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Telegram Gifts</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#games" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">O‘yinlarga donat</a>
+          <a href="#tariflar" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Narxlar</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#biz-haqimizda" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Biz haqimizda</a>
+          <a href="#faq" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">Yordam</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-icon -->
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mavzuni almashtirish" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]">light_mode</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="#kirish" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest whitespace-nowrap">
+            <span data-design-text-token="label-md">Kirish</span>
+          </a>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="#royxatdan-otish" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary dark:hover:bg-dark-primary dark:hover:text-dark-on-primary whitespace-nowrap">
+            <span data-design-text-token="label-md">Ro‘yxatdan o‘tish</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Hero Banner -->
+      <section class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+        <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+              <span data-design-text-token="label-sm">Rasmiy Telegram Premium obunasi</span>
+            </span>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md text-light-on-surface dark:text-dark-on-surface text-balance">
+              Telegram Premium tariflari
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              O‘zingiz yoki yaqiningiz uchun qulay muddatni tanlang. Uzcard va Humo kartalari orqali 10 soniyada faollashtiriladi.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant shrink-0">
+            <span class="material-symbols-outlined text-[24px] text-light-secondary dark:text-dark-secondary" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Har bir oy uchun +1 Stars</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Bonus balansingizga avtomatik qo‘shiladi</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subscription Plans + Instant Order Summary -->
+      <section id="tariflar" class="max-w-[1280px] mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- 4 Subscription Cards -->
+        <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- 1 oy -->
+          <article data-plan-id="1-oy" data-plan-name="1 oylik Telegram Premium" data-plan-price="50 000 so‘m" data-plan-bonus="+1 Stars bonus" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="plan-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change cursor-pointer">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">1 oy</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Boshlang‘ich sinov muddati</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">+1 ★</span>
+              </header>
+
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-mono text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">50 000</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">so‘m</span>
+              </div>
+
+              <ul class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>4 GB gacha fayl yuklash</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>Reklamasiz kanallar</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>10 soniyada ulanish</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer>
+              <button type="button" class="select-plan-btn w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest">
+                <span data-design-text-token="label-lg">Tanlash</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 3 oy -->
+          <article data-plan-id="3-oy" data-plan-name="3 oylik Telegram Premium" data-plan-price="179 000 so‘m" data-plan-bonus="+3 Stars bonus" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="plan-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change cursor-pointer">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">3 oy</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Qulay choraklik obuna</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">+3 ★</span>
+              </header>
+
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-mono text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">179 000</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">so‘m</span>
+              </div>
+
+              <ul class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>Barcha Premium funksiyalar</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>Ovozli xabarni matnga o‘girish</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>Sovg‘a sifatida yuborish mumkin</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer>
+              <button type="button" class="select-plan-btn w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest">
+                <span data-design-text-token="label-lg">Tanlash</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 6 oy -->
+          <article data-plan-id="6-oy" data-plan-name="6 oylik Telegram Premium" data-plan-price="239 000 so‘m" data-plan-bonus="+6 Stars bonus" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="plan-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change cursor-pointer">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">6 oy</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Yarim yillik tejamkorlik</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">+6 ★</span>
+              </header>
+
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-mono text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">239 000</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">so‘m</span>
+              </div>
+
+              <ul class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>Oyiga ~39 800 so‘m dan tushadi</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>Eksklyuziv stiker va reaktsiyalar</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">check_circle</span>
+                  <span>Real vaqtda xabar tarjimasi</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer>
+              <button type="button" class="select-plan-btn w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest">
+                <span data-design-text-token="label-lg">Tanlash</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 12 oy (Featured / Active Default) -->
+          <article data-plan-id="12-oy" data-plan-name="12 oylik Telegram Premium" data-plan-price="429 000 so‘m" data-plan-bonus="+12 Stars bonus" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="plan-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-primary dark:border-dark-primary transition-colors duration-state-change cursor-pointer">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">12 oy</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Eng foydali yillik tarif</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">Eng foydali</span>
+              </header>
+
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-mono text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">429 000</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">so‘m</span>
+              </div>
+
+              <ul class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary">check_circle</span>
+                  <span>Oyiga atigi 35 750 so‘m dan</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary">check_circle</span>
+                  <span>+12 Stars sovg‘a balansi</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary">check_circle</span>
+                  <span>Telegram Business imkoniyatlari</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer>
+              <button type="button" class="select-plan-btn w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary dark:hover:bg-dark-primary dark:hover:text-dark-on-primary">
+                <span data-design-text-token="label-lg">Tanlangan</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+
+        <!-- Sticky Quick Checkout Panel -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Tezkor buyurtma</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Tarifni tanlab Telegram manzilingizni kiriting.</p>
+          </div>
+
+          <!-- Recipient Toggle -->
+          <div class="grid grid-cols-2 gap-gutter-xs p-1 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
+            <button type="button" data-recipient="self" class="recipient-btn py-2 rounded-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md">O‘zim uchun</button>
+            <button type="button" data-recipient="gift" class="recipient-btn py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Do‘stimga sovg‘a</button>
+          </div>
+
+          <!-- Telegram Username Input (from Component Kit) -->
+          <!-- COMPONENT: input-field-text -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Telegram username</span>
+            <input type="text" placeholder="@username" aria-describedby="premium-username-hint" class="w-full px-gutter-md py-3 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary focus:outline-none">
+            <span id="premium-username-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Obuna faollashtiriladigan Telegram manzil</span>
+          </label>
+
+          <!-- Selected Plan Summary -->
+          <div class="p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Tanlangan tarif</span>
+              <span id="summary-plan-name" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">12 oylik Telegram Premium</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Bonus</span>
+              <span id="summary-plan-bonus" data-design-text-token="label-md" class="font-label text-label-md text-light-secondary dark:text-dark-secondary">+12 Stars bonus</span>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Jami to‘lov</span>
+              <span id="summary-plan-price" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-primary dark:text-dark-primary tabular-nums">429 000 so‘m</span>
+            </div>
+          </div>
+
+          <!-- Primary CTA -->
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary dark:hover:bg-dark-primary dark:hover:text-dark-on-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Xarid qilish</span>
+          </button>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-center">
+            Uzcard · Humo · Click · Payme orqali xavfsiz to‘lov
+          </p>
+        </aside>
+      </section>
+
+      <!-- Premium Features Grid -->
+      <section class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+        <div class="max-w-[1280px] mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Telegram Premium imkoniyatlari</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Obunani faollashtirganingizdan so‘ng barcha cheklovlar olib tashlanadi.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] text-light-primary dark:text-dark-primary">cloud_upload</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">4 GB fayl yuklash</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Katta hajmdagi video va hujjatlarni cheklovsiz yuboring va maksimal tezlikda yuklab oling.</p>
+            </article>
+
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] text-light-secondary dark:text-dark-secondary">graphic_eq</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Ovozni matnga o‘girish</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Ovozli va video xabarlarni bir bosishda matn ko‘rinishida o‘qing.</p>
+            </article>
+
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] text-light-primary dark:text-dark-primary">block</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Reklamasiz muhit</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Ommaviy kanallardagi homiylik xabarlari butunlay o‘chiriladi.</p>
+            </article>
+
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] text-light-secondary dark:text-dark-secondary">translate</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Real vaqtda tarjima</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Xorijiy tillardagi chat va kanallarni avtomatik tarjima qiling.</p>
+            </article>
+
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] text-light-primary dark:text-dark-primary">verified</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Premium nishon va emojilar</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Ismingiz yonida yulduzcha belgisi va minglab animatsiyali reaktsiyalar.</p>
+            </article>
+
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] text-light-secondary dark:text-dark-secondary">storefront</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Telegram Business</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Ish vaqti, tezkor javoblar va salomlashish xabarlarini sozlang.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="max-w-[1280px] mx-auto px-page-margin py-section flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Ko‘p beriladigan savollar</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Akkauntga kirish paroli so‘raladimi?</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Yo‘q, faqat Telegram @username manzilingiz kifoya. Obuna rasmiy sovg‘a tizimi orqali xavfsiz yuboriladi.</p>
+          </div>
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Obuna qancha vaqtda faollashadi?</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">To‘lov tasdiqlangach odatda 10 soniya ichida Telegram hisobingizda Premium faollashadi.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity with Bosh sahifa) -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-on-surface dark:text-dark-on-surface">Sharifov TG</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Telegram Stars, Premium, Gifts va o‘yinlarga donat xizmati. Uzcard va Humo orqali tezkor to‘lov.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Xizmatlar</h4>
+          <a href="../bosh-sahifa/BoshSahifa.html#stars" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Telegram Stars</a>
+          <a href="#tariflar" class="font-body text-body-sm text-light-primary dark:text-dark-primary">Telegram Premium</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#gifts" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Telegram Gifts</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#games" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">O‘yinlarga donat</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Platforma</h4>
+          <a href="#tariflar" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Narxlar</a>
+          <a href="../bosh-sahifa/BoshSahifa.html#biz-haqimizda" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Biz haqimizda</a>
+          <a href="#faq" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Yordam markazi</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Aloqa</h4>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Telegram: @sharifovtg_bot</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Qo‘llab-quvvatlash: 24/7</span>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant dark:border-dark-outline-variant py-gutter-md text-center">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">© 2027 Sharifov TG. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      var icon = document.getElementById('theme-icon');
+      if (toggle && icon) {
+        toggle.addEventListener('click', function () {
+          var isDark = html.classList.toggle('dark');
+          icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        });
+      }
+
+      var cards = document.querySelectorAll('.plan-card');
+      var summaryName = document.getElementById('summary-plan-name');
+      var summaryPrice = document.getElementById('summary-plan-price');
+      var summaryBonus = document.getElementById('summary-plan-bonus');
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          var selectedId = card.getAttribute('data-plan-id');
+          cards.forEach(function (c) {
+            var isSelected = c.getAttribute('data-plan-id') === selectedId;
+            var btn = c.querySelector('.select-plan-btn');
+            var btnLabel = btn ? btn.querySelector('span') : null;
+            if (isSelected) {
+              c.classList.remove('border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container-low');
+              c.classList.add('border-2', 'border-light-primary', 'dark:border-dark-primary', 'bg-light-surface-container', 'dark:bg-dark-surface-container');
+              if (btn) {
+                btn.className = 'select-plan-btn w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary dark:hover:bg-dark-primary dark:hover:text-dark-on-primary';
+              }
+              if (btnLabel) btnLabel.textContent = 'Tanlangan';
+            } else {
+              c.classList.remove('border-2', 'border-light-primary', 'dark:border-dark-primary', 'bg-light-surface-container', 'dark:bg-dark-surface-container');
+              c.classList.add('border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container-low');
+              if (btn) {
+                btn.className = 'select-plan-btn w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest';
+              }
+              if (btnLabel) btnLabel.textContent = 'Tanlash';
+            }
+          });
+          if (summaryName) summaryName.textContent = card.getAttribute('data-plan-name');
+          if (summaryPrice) summaryPrice.textContent = card.getAttribute('data-plan-price');
+          if (summaryBonus) summaryBonus.textContent = card.getAttribute('data-plan-bonus');
+        });
+      });
+
+      var recipientBtns = document.querySelectorAll('.recipient-btn');
+      recipientBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-recipient');
+          recipientBtns.forEach(function (b) {
+            var active = b.getAttribute('data-recipient') === mode;
+            b.className = active
+              ? 'recipient-btn py-2 rounded-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md'
+              : 'recipient-btn py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md';
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
